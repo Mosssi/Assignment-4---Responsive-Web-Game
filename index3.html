@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Web game</title>
+  <link rel="stylesheet" href="./styles/style.css">
+  <script src="./js/script.js" defer ></script>
+</head>
+
+<body>
+  <header class="header">Responsive Game</header>
+
+  <!-- The entire container -->
+  <main>
+    
+    <div id="toast_container"></div>
+
+    <section id="cover">
+      <div class="popup">
+        <h2 id="pop_title">Title</h2>
+        <p id="pop_msg">Message goes here</p>
+        <button id="btn_restart">Play Again</button>
+      </div>
+    </section>
+    
+    <!-- number board -->
+    <section id="board">
+    </section>
+
+    <!-- keyboard -->
+    <section class="keyboard">        
+      <div class="keyboard_row">
+        <button class="key" data_key="1">1</button>
+        <button class="key" data_key="2">2</button>
+        <button class="key" data_key="3">3</button>
+        <button class="key" data_key="4">4</button>
+        <button class="key" data_key="5">5</button>
+      </div>
+        
+      <div class="keyboard_row">
+        <button class="key" data_key="6">6</button>
+        <button class="key" data_key="7">7</button>
+        <button class="key" data_key="8">8</button>
+        <button class="key" data_key="9">9</button>
+        <button class="key" data_key="0">0</button>
+      </div>
+
+      <div class="keyboard_row">
+        <button class="key" id="enter">Enter</button>
+        <button class="key" id="del">⌫</button>
+      </div>
+
+    </section>
+
+   
+  </main>
+  
+</body>
+</html>
